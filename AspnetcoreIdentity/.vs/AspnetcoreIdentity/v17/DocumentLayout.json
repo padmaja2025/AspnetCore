@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\aspnetcoreidentity\\migrations\\20250826001817_corrected department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE892124-A8F5-469E-8519-09F12AE5CBDE}|AspnetcoreIdentity.csproj|solutionrelative:migrations\\20250826001817_corrected department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T00:35:57.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwCAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:50:49.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:37:42.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwCgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:56:26.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T01:39:26.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T01:48:08.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwCcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T01:38:45.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\ViewModel\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\ViewModel\\RegisterViewModel.cs",
+              "RelativeToolTip": "ViewModel\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:21:02.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250826001817_corrected department.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Migrations\\20250826001817_corrected department.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250826001817_corrected department.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Migrations\\20250826001817_corrected department.cs",
+              "RelativeToolTip": "Migrations\\20250826001817_corrected department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:18:18.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Models\\Department.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Models\\Department.cs",
+              "RelativeToolTip": "Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:53:33.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T20:05:11.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T20:04:53.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:39:32.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\AspnetcoreIdentity\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:52:03.255Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

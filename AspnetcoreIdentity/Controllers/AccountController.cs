@@ -1,4 +1,5 @@
-﻿using AspnetcoreIdentity.ViewModel;
+﻿using AspnetcoreIdentity.Models;
+using AspnetcoreIdentity.ViewModel;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
@@ -7,9 +8,9 @@ namespace AspnetcoreIdentity.Controllers
 {
     public class AccountController : Controller
     {
-        private readonly UserManager<IdentityUser> _usermanager;
-        private readonly SignInManager<IdentityUser> _signinmanger;
-        public AccountController(UserManager<IdentityUser> usermanager, SignInManager<IdentityUser> signinmanager)
+        private readonly UserManager<ApplicationUser> _usermanager;
+        private readonly SignInManager<ApplicationUser> _signinmanger;
+        public AccountController(UserManager<ApplicationUser> usermanager, SignInManager<ApplicationUser> signinmanager)
         {
             _usermanager = usermanager;
             _signinmanger = signinmanager;
@@ -24,6 +25,21 @@ namespace AspnetcoreIdentity.Controllers
             return View();
         }
 
+        [AcceptVerbs("Get", "Post")]
+        [AllowAnonymous]
+        public async Task<IActionResult> IsEmailInUse(string Email)
+        {
+          var user =   await _usermanager.FindByEmailAsync(Email);
+
+            if(user == null)
+            {
+                return Json(true); // email is not present so it no error
+            }
+
+            return Json($"Email {Email} is already taken . Please use another email");
+        }
+
+
         /// <summary>
         /// Register 
         /// </summary>
@@ -35,10 +51,12 @@ namespace AspnetcoreIdentity.Controllers
         {
             if(ModelState.IsValid)
             {
-                var user = new IdentityUser
+                var user = new ApplicationUser
                 {
                     UserName = registermodel.Email,
-                    Email = registermodel.Email
+                    Email = registermodel.Email,
+                    City = registermodel.City,
+                    State = registermodel.State
                 };
 
 
@@ -92,22 +110,23 @@ namespace AspnetcoreIdentity.Controllers
         /// <returns></returns>
         [AllowAnonymous]
         [HttpPost]
-        public async Task<IActionResult> Login(LoginViewModel loginmodel,string returnUrl)
+        public async Task<IActionResult> Login(LoginViewModel loginmodel,string ReturnUrl)
         {
             if (ModelState.IsValid)
             {
                 var result = await _signinmanger.PasswordSignInAsync(loginmodel.Email, loginmodel.Password, loginmodel.RememberMe, false);
                 if (result.Succeeded)
                 {
-                    if (string.IsNullOrEmpty(returnUrl) && Url.IsLocalUrl(returnUrl))
+                    if (!string.IsNullOrEmpty(ReturnUrl) && Url.IsLocalUrl(ReturnUrl))
                     {
 
-                        return LocalRedirect(returnUrl);
-                      
+                        return Redirect(ReturnUrl);
+
 
                     }
                     else
                     {
+                       
                         return RedirectToAction("index", "home");
 
                     }

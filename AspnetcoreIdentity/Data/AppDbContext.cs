@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace AspnetcoreIdentity.Data
 {
-    public class AppDbContext  : IdentityDbContext
+    public class AppDbContext  : IdentityDbContext<ApplicationUser>
   
     {
 

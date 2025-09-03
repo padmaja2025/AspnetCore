@@ -34,6 +34,20 @@
                     <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
                 </div>
 
+                <!-- City-->
+                <div class="mb-3">
+                    <label asp-for="City" class="form-label"></label>
+                    <input asp-for="City" type="text" class="form-control" placeholder="City" />
+                    
+                </div>
+
+                <!-- State-->
+                <div class="mb-3">
+                    <label asp-for="State" class="form-label"></label>
+                    <input asp-for="State" type="text" class="form-control" placeholder="State" />
+                    
+                </div>
+
                 <!-- Submit Button -->
                 <button type="submit" class="btn btn-primary w-100">Register</button>
             </form>

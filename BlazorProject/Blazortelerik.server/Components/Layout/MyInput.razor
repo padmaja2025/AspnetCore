@@ -1,0 +1,19 @@
+﻿@rendermode InteractiveServer
+
+<input type="text" @bind=MyName />
+
+<button class="btn btn-primary" @onclick=UpdateMyName> Click me to change name </button>
+
+@code {
+	[Parameter]
+	public string MyName { get; set; }
+
+	[Parameter]
+	public EventCallback<string> MyNameChanged { get; set; }
+
+	private async Task UpdateMyName()
+	{
+		//MyName = "AmuluElazar";
+		await MyNameChanged.InvokeAsync(MyName);
+	}
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blazortelerik.server", "Blazortelerik.server\Blazortelerik.server.csproj", "{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blazorclientside", "Blazorclientside\Blazorclientside.csproj", "{36001D67-1A76-4A0D-818E-D35D5E265E10}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36001D67-1A76-4A0D-818E-D35D5E265E10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36001D67-1A76-4A0D-818E-D35D5E265E10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36001D67-1A76-4A0D-818E-D35D5E265E10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36001D67-1A76-4A0D-818E-D35D5E265E10}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {612439BC-E350-4280-ABF4-856A509266A4}
+	EndGlobalSection
+EndGlobal

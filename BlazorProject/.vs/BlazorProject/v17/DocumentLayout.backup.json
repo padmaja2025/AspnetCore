@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\layout\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\layout\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\layout\\myinput.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\layout\\myinput.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\layout\\hello.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\layout\\hello.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\layout\\hello.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\layout\\hello.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36001D67-1A76-4A0D-818E-D35D5E265E10}|Blazorclientside\\Blazorclientside.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazorclientside\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36001D67-1A76-4A0D-818E-D35D5E265E10}|Blazorclientside\\Blazorclientside.csproj|solutionrelative:blazorclientside\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36001D67-1A76-4A0D-818E-D35D5E265E10}|Blazorclientside\\Blazorclientside.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazorclientside\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36001D67-1A76-4A0D-818E-D35D5E265E10}|Blazorclientside\\Blazorclientside.csproj|solutionrelative:blazorclientside\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\blazorproject\\blazortelerik.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AEF85D5A-006B-4194-8C05-C8EADC2D44B9}|Blazortelerik.server\\Blazortelerik.server.csproj|solutionrelative:blazortelerik.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\Home.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Layout\\Home.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\Home.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Layout\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:51:37.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Hello.razor.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\Hello.razor.cs",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Layout\\Hello.razor.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\Hello.razor.cs",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Layout\\Hello.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T20:10:08.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hello.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\Hello.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Layout\\Hello.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\Hello.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Layout\\Hello.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:56:26.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:56:02.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyInput.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\MyInput.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Layout\\MyInput.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\MyInput.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Layout\\MyInput.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T20:30:42.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Layout\\NavMenu.razor.css",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T20:06:04.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\wwwroot\\app.css",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\wwwroot\\app.css",
+              "RelativeToolTip": "Blazortelerik.server\\wwwroot\\app.css",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T20:05:48.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:57:02.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Pages\\Weather.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:51:32.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:48:37.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazorclientside\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "Blazorclientside\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazorclientside\\wwwroot\\index.html",
+              "RelativeToolTip": "Blazorclientside\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-21T19:44:46.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazorclientside\\App.razor",
+              "RelativeDocumentMoniker": "Blazorclientside\\App.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazorclientside\\App.razor",
+              "RelativeToolTip": "Blazorclientside\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:44:42.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Components\\App.razor",
+              "RelativeToolTip": "Blazortelerik.server\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T19:44:20.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Program.cs",
+              "RelativeDocumentMoniker": "Blazortelerik.server\\Program.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\BlazorProject\\Blazortelerik.server\\Program.cs",
+              "RelativeToolTip": "Blazortelerik.server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:27:00.705Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

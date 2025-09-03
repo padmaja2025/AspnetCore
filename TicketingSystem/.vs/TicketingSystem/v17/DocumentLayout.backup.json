@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F590D9A-BD9B-41BF-A725-78090C5FDB03}|TicketingSystem.Application\\TicketingSystem.Application.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\ticketingsystem\\ticketingsystem.application\\contracts\\persistence\\iasyncrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F590D9A-BD9B-41BF-A725-78090C5FDB03}|TicketingSystem.Application\\TicketingSystem.Application.csproj|solutionrelative:ticketingsystem.application\\contracts\\persistence\\iasyncrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\ticketingsystem\\ticketingsystem.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|solutionrelative:ticketingsystem.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\ticketingsystem\\ticketingsystem.domain\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|solutionrelative:ticketingsystem.domain\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\ticketingsystem\\ticketingsystem.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|solutionrelative:ticketingsystem.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|c:\\users\\pburd\\documents\\projectforresume\\aspnetcore\\ticketingsystem\\ticketingsystem.domain\\common\\auditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{436030F0-BA35-4354-9D6D-B62A101E69AD}|Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj|solutionrelative:ticketingsystem.domain\\common\\auditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IAsyncRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\TicketingSystem.Application\\Contracts\\Persistence\\IAsyncRepository.cs",
+              "RelativeDocumentMoniker": "TicketingSystem.Application\\Contracts\\Persistence\\IAsyncRepository.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\TicketingSystem.Application\\Contracts\\Persistence\\IAsyncRepository.cs",
+              "RelativeToolTip": "TicketingSystem.Application\\Contracts\\Persistence\\IAsyncRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:51:33.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuditableEntity.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Common\\AuditableEntity.cs",
+              "RelativeDocumentMoniker": "Ticketingsystem.Domain\\Common\\AuditableEntity.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Common\\AuditableEntity.cs",
+              "RelativeToolTip": "Ticketingsystem.Domain\\Common\\AuditableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:36:32.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Ticketingsystem.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Ticketingsystem.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:22:21.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Ticketingsystem.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "Ticketingsystem.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:22:09.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Entities\\Event.cs",
+              "RelativeDocumentMoniker": "Ticketingsystem.Domain\\Entities\\Event.cs",
+              "ToolTip": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Entities\\Event.cs",
+              "RelativeToolTip": "Ticketingsystem.Domain\\Entities\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:21:54.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

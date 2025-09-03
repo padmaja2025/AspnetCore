@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qp8zy7TBSwA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pburd\\Documents\\Projectforresume\\AspnetCore\\TicketingSystem\\Ticketingsystem.Domain\\Ticketingsystem.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pburd\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.300\\microsoft.net.sdk.compilers.toolset.9.0.300.nupkg.sha512"
+  ],
+  "logs": []
+}
